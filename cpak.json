@@ -4,7 +4,7 @@
   "name": "Telegram Desktop",
   "description": "Chat, call and share files with Telegram.",
   "version": "7.2.5",
-  "image": "ghcr.io/containerpak/telegram@sha256:2201a31a528a792ac01ae457ab88c91d10e1da4f179187b5fa343b6343a8ff92",
+  "image": "ghcr.io/containerpak/telegram@sha256:ea563c1f1f18e6d0d19aed71e37939a1154de9a8924022c1678a9d16b2fbc72a",
   "binaries": [
     "/usr/bin/telegram-desktop"
   ],
